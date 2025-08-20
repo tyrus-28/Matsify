@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML CSS Website</title>
+   <script src="https://kit.fontawesome.com/4f2338d8c5.js" crossorigin="anonymous"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #63baf8, #000000);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+    }
+
+    .login-box {
+      background: #111;
+      padding: 40px;
+      border-radius: 10px;
+      width: 350px;
+      text-align: center;
+    }
+
+    .login-box img {
+      width: 40px;
+      margin-bottom: 10px;
+    }
+
+    .login-box h2 {
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+      position: center; 
+    }
+
+    .btn-google {
+      background: #fff;
+      color: #000;
+    }
+
+    .btn-google:hover {
+      background: #ddd;
+    }
+
+    .btn-facebook {
+      background: #1877f2;
+      color: white;
+    }
+
+    .btn-facebook:hover {
+      background: #0f5dc8;
+    }
+
+    .btn-apple {
+      background: #000;
+      color: white;
+      border: 1px solid #555;
+    }
+
+    .btn-apple:hover {
+      background: #222;
+    }
+
+    .divider {
+      margin: 20px 0;
+      border-bottom: 1px solid #333;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #333;
+      border-radius: 5px;
+      background: #222;
+      color: white;
+      outline: none;
+    }
+
+    .btn-login {
+      background: #5dc5eb;
+      color: white;
+      font-weight: bold;
+      position: center;
+    }
+
+    .btn-login:hover {
+      background: #5bcbf0;
+    }
+
+    .signup {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    .signup a {
+      color: #1d82b9;
+      text-decoration: none;
+    }
+
+    .signup a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-box">   
+    <h2>Log in to Matsify</h2>
+
+    <button class="btn btn-google">Continue with Google</button>
+    <button class="btn btn-facebook">Continue with Facebook</button>
+    <button class="btn btn-apple">Continue with Apple</button>
+
+    <div class="divider"></div>
+
+    <form>
+      <input type="text" placeholder="Email or username" required>
+      <button type="submit" class="btn btn-login"><a href= "music.html">Log in</a> </button>
+    </form>
+
+    <div class="signup">
+      Don’t have an account? <a href="signup.html"><u>Sign up for Matsify</u></a>
+    </div>
+  </div>
+</body>
+</html>

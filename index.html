@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+   
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML CSS Website</title>
+    
+      <script src="https://kit.fontawesome.com/4f2338d8c5.js" crossorigin="anonymous"></script>
+
+    
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <style>
+    * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Kumbh Sans', sans-serif;
+
+}
+
+.navbar {
+    background: #ffffff;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.navbar__container {
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    z-index: 1;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+
+#navbar__logo {
+    background-color: #223676;
+    background-image: linear-gradient(to top, #2a72d7, #15259e 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    background-clip: text;  
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-style: Arial, sans-serif;
+    font-weight: bold;
+}
+
+.fa-gem {
+    margin-right: 0.5rem;
+}
+
+.navbar__menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    text-align: center;
+}
+
+.navbar__item {
+    height: 80px;
+}
+
+.navbar__links {
+    color: #223676;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    padding: 0 1rem;
+    height: 100%;
+    justify-content: center;
+}
+
+.navbar__btn {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding: 0 1rem;
+    width: 100%;   
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 4px;
+    background: #42c8ea;
+    color: #fff;
+    outline: none;
+    border: none;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+}
+
+.button:hover {
+    transition: all 0.3s ease;
+    background: #031321;
+}
+
+.navbar__links:hover {
+    transition: all 0.3s ease;
+    color: #031321;
+}
+
+
+
+.main{
+    background-color: #000000;
+}
+
+.main__container{
+    display: grid;
+    justify-self: center;
+    align-items: center;
+    height: 90vh;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 50px;
+    grid-template-columns: 1fr 1fr;
+    background-color: #F8F8F8;
+    width: 100%;
+    z-index: 1;
+     background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(8, 8, 8, 0.1) 100%
+      ),
+      url('/images/pic5.jpg');
+    background-size: cover;
+    position: relative;
+}
+.main__content h1{
+    background-color: #F8F8F8;
+    font-size: 5rem;
+    background-image: linear-gradient(to top, #ffffff, #117cb6 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+}
+
+.main__content h2{
+    background-color: #062342;
+    font-size: 2.5rem;
+    background-image: linear-gradient(to top, #0d254f, #020629 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+}
+
+
+.main__btn{
+    font-size: 1rem;
+    background-image: linear-gradient(to top, #37a9e7, #459de5 100%);
+    padding: 14px 32px;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    margin-top: 2rem;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.35s;
+    outline: none;
+}
+
+.main__btn a{
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    text-decoration: none;
+}
+
+.main__btn::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: #08286a;
+    transition: all 0.35s;
+    border-radius: 4px;
+}
+
+.main__btn:hover{
+    color: #fff;
+}
+
+
+.main__btn:hover::after{
+    width: 100%;
+}
+
+.main__img--container{
+   text-align: center;
+}
+
+#main__img{
+    width: 105%;
+    height: 100%;
+}
+
+
+
+
+.services {
+    background: #000000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .services h1 {
+    background-color: #ffffff;
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .services__container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .services__card {
+    margin: 1rem;
+    height: 525px;
+    width: 725px;
+    border-radius: 6px;
+    background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(17, 17, 17, 0.6) 100%
+      ),
+      url('/images/pic2.jpg');
+    background-size: cover;
+    position: relative;
+    color: #fff;
+  }
+  
+  .services__card:before {
+    opacity: 0.2;
+  }
+  
+  .services__card:nth-child(2) {
+    background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(17, 17, 17, 0.9) 100%
+      ),
+      url('/images/pic3.jpg');
+  }
+  
+  .services__card h2 {
+    position: absolute;
+    top: 350px;
+    left: 30px;
+  }
+  
+  .services__card p {
+    position: absolute;
+    top: 400px;
+    left: 30px;
+  }
+  
+  .services__card button {
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    background: #f77062;
+    position: absolute;
+    top: 440px;
+    left: 30px;
+    font-size: 1rem;
+  }
+  
+  .services__card button:hover {
+    cursor: pointer;
+  }
+  
+  .services__card:hover {
+    transform: scale(1.075);
+    transition: 0.2s ease-in;
+    cursor: pointer;
+  }
+  </style>
+  <body>
+    
+    <nav class="navbar">
+      <div class="navbar__container">
+        <a href="/" id="navbar__logo"></i>Matsify</a>
+        <div class="navbar__toggle" id="mobile-menu">
+          <span class="bar"></span> <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+        <ul class="navbar__menu">
+          <li class="navbar__item">
+            <a href="/" class="navbar__links">Home</a>
+          </li>
+          <li class="navbar__item">
+            <a class='navbar__links' href='/play.html'>Play</a>
+          </li>
+          <li class="navbar__item">
+            <a href="/" class="navbar__links">About</a>
+          </li>
+          <li class="navbar__btn"><a href="login.html" class="button">Log in</a></li>
+        </ul>
+      </div>
+    </nav>
+
+  
+    <div class="main">
+      <div class="main__container">
+        <div class="main__content">
+          <h1>MATSIFY</h1>
+          <h2>Life is better with music!</h2>
+          <button class="main__btn"><a href="login.html">Get Started</a></button>
+        </div>
+        <div class="main__img--container">
+
+      </div>
+    </div>
+
+   
+    <div class="services">
+      <h1> "Music is the mediator between the spiritual and the sensual life." - Ludwig van Beethoven</h1>
+      <div class="services__container">
+        <div class="services__card">
+          <h2>Without music, life would be a mistake.</h2>
+          <p>Listen now!</p>
+          <button>GET STARTED</button>
+        </div>
+        <div class="services__card">
+          <h2>Where words fail, music speaks.</h2>
+          <p>Life is a song. Love is the music.</p>
+          <button>EXPLORE MORE</button>
+        </div>
+      </div>
+    </div>         
+            
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,480 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+   
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML CSS Website</title>
+    
+      <script src="https://kit.fontawesome.com/4f2338d8c5.js" crossorigin="anonymous"></script>
+
+    
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    
+  </head>
+  <style>* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Kumbh Sans', sans-serif;
+
+}
+
+.navbar {
+    background: #eaefea;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.navbar__container {
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    z-index: 1;
+    width: 100%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 50px;
+}
+
+#navbar__logo {
+    background-color: #223676;
+    background-image: linear-gradient(to top, #2a72d7, #15259e 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    background-clip: text;  
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-style: Arial, sans-serif;
+    font-weight: bold;
+}
+
+.fa-gem {
+    margin-right: 0.5rem;
+}
+
+.navbar__menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    text-align: center;
+}
+
+.navbar__item {
+    height: 80px;
+}
+
+.navbar__links {
+    color: #223676;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    padding: 0 1rem;
+    height: 100%;
+    justify-content: center;
+}
+
+.navbar__btn {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding: 0 1rem;
+    width: 100%;   
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    border-radius: 4px;
+    background: #42c8ea;
+    color: #fff;
+    outline: none;
+    border: none;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+}
+
+.button:hover {
+    transition: all 0.3s ease;
+    background: #031321;
+}
+
+.navbar__links:hover {
+    transition: all 0.3s ease;
+    color: #031321;
+}
+
+@media screen and (max-width: 960px) {
+    .navbar__container{
+        display: flex;
+        justify-content: space-between;
+        height: 80px;
+        padding: 0;
+        z-index: 1;
+        width: 100%;
+        max-width: 1300px;
+    }
+
+    .navbar__menu{
+        display: grid;
+        grid-template-columns: auto;
+        margin: 0;
+        width: 100%;
+        position: absolute;
+        transition: all 0.5s ease;
+        z-index: -1;
+        height: 50vh;
+        background: #ffffff;
+        top: -1000px;
+        opacity: 0;
+    }
+
+    .navbar__menu.active{
+        background: #fffdfd;
+        z-index: 99;
+        top: 100%;
+        transition: all 0.5s ease;
+        height: 50vh;
+        font-size: 1.6rem;
+        opacity: 1;
+    }
+
+    #navbar__logo{
+        padding-left: 25px;
+    }
+
+    .navbar__toggle .bar{
+        width: 25px;
+        height: 3px;
+        margin: 5px auto;
+        transition: all 0.3s ease-in-out;
+        background: #fff;
+    }
+
+    .navbar__item{
+        width: 100%;
+    }
+
+    .navbar__links{
+        text-align: center;
+        padding: 2rem;
+        width: 100%;
+        display: table;
+    }
+
+    #mobile-menu{
+        position: absolute;
+        top: 20%;
+        right: 7%;
+        transform: translate(5%, 20%);
+    }
+
+    .navbar__btn{
+        padding-bottom: 2rem;
+    }
+
+    .button{
+        width: 80%;
+        justify-content: center;
+        align-items: center;
+        height: 80px;
+        margin: 0;
+        display: flex;
+    }
+
+    .navbar__toggle .bar{
+        display: block;
+        cursor: pointer;
+    }
+
+    #mobile-menu.is-active .bar:nth-child(2){
+        opacity: 0;
+    }
+
+    #mobile-menu.is-active .bar:nth-child(1){
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    #mobile-menu.is-active .bar:nth-child(3){
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+}
+
+
+
+
+
+
+.main{
+    background-color: #ffffff;
+}
+
+.main__container{
+    display: grid;
+    justify-self: center;
+    align-items: center;
+    height: 90vh;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 50px;
+    grid-template-columns: 1fr 1fr;
+    background-color: #F8F8F8;
+    width: 100%;
+    z-index: 1;
+     background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(17, 17, 17, 0.6) 100%
+      ),
+      url('/images/pic2.jpg');
+    background-size: cover;
+    position: relative;
+}
+.main__content h1{
+    background-color: #F8F8F8;
+    font-size: 3rem;
+    background-image: linear-gradient(to top, #78a8ed, #185d83 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+}
+
+.main__content h2{
+    background-color: #3379c4;
+    font-size: 2rem;
+    background-image: linear-gradient(to top, #1155cc, #2635c2 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+}
+
+.main__content p{
+    font-size: 1.5rem;
+    margin-top: 1rem;
+    font-weight: 500;
+    color: #6787de;
+}
+
+.main__btn{
+    font-size: 1rem;
+    background-image: linear-gradient(to top, #37a9e7, #459de5 100%);
+    padding: 14px 32px;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    margin-top: 2rem;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.35s;
+    outline: none;
+}
+
+.main__btn a{
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    text-decoration: none;
+}
+
+.main__btn::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: #08286a;
+    transition: all 0.35s;
+    border-radius: 4px;
+}
+
+.main__btn:hover{
+    color: #fff;
+}
+
+
+.main__btn:hover::after{
+    width: 100%;
+}
+
+.main__img--container{
+   text-align: center;
+}
+
+#main__img{
+    width: 105%;
+    height: 100%;
+}
+
+
+
+
+.services {
+    background: #F8F8F8;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+   
+  .services__container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .services__card {
+    margin: 0.5rem;
+    height: 150px;
+    width: 300px;
+    border-radius: 6px;
+    background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(17, 17, 17, 0.6) 100%
+      ),
+      url('/images/pic2.jpg');
+    background-size: cover;
+    position: relative;
+    color: #fff;
+
+  }
+  .services__card {
+    margin: 0.5rem;
+    height: 150px;
+    width: 300px;
+    border-radius: 6px;
+    background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(17, 17, 17, 0.6) 100%
+      ),
+      url('/images/pic2.jpg');
+    background-size: cover;
+    position: relative;
+    color: #fff;
+  }
+
+   .services__card {
+    margin: 0.5rem;
+    height: 150px;
+    width: 300px;
+    border-radius: 6px;
+    background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(17, 17, 17, 0.6) 100%
+      ),
+      url('/images/pic2.jpg');
+    background-size: cover;
+    position: bottom ;
+    color: #fff;
+   }
+
+
+  
+  .services__card:before {
+    opacity: 0.2;
+  }
+  
+  .services__card:nth-child(2) {
+    background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(17, 17, 17, 0.9) 100%
+      ),
+      url('/images/pic3.jpg');
+  }
+  
+  .services__card button {
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    outline: none;
+    border-radius: 4px;
+    background: #f77062;
+    position: absolute;
+    top: 440px;
+    left: 30px;
+    font-size: 1rem;
+  }
+  
+  .services__card button:hover {
+    cursor: pointer;
+  }
+  
+  .services__card:hover {
+    transform: scale(1.075);
+    transition: 0.2s ease-in;
+    cursor: pointer;
+  }
+  
+ 
+  </style>
+  <body>
+    
+    <nav class="navbar">
+      <div class="navbar__container">
+        <a href="/" id="navbar__logo"><i class="fas fa-face-laugh-beam"></i>Matsify</a>
+        <div class="navbar__toggle" id="mobile-menu">
+          <span class="bar"></span> <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+        <ul class="navbar__menu">
+          <li class="navbar__item">
+            <a href="/" class="navbar__links">Home</a>
+          </li>
+          <li class="navbar__item">
+            <a class='navbar__links' href=>More</a>
+          </li>
+          <li class="navbar__item">
+            <a href="/" class="navbar__links">About</a>
+          </li>
+          <li class="navbar__btn"><a href="/" class="button">Sign Up</a></li>
+        </ul>
+      </div>
+    </nav>
+
+  
+    <div class="main">
+      <div class="main__container">
+        <div class="main__content">
+          <h1></h1>
+        </div>
+        <div class="main__img--container">
+      </div>
+    </div>
+    
+    <div class="services">
+            
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
